@@ -29,8 +29,8 @@ export function HomePage() {
       <GlobalHeader />
       <section className="hero hero--single">
         <div>
-          <span className="badge">Набор на подготовительные программы</span>
-          <h1>Курсы подготовки, расписание на неделю и единое рабочее место для клиента, тренера и администратора</h1>
+          
+          <h1>Центр спортивной подготовки</h1>
           <p>
             Запишитесь на курс, отслеживайте расписание и следите за своими результатами.
           </p>
@@ -56,7 +56,7 @@ export function HomePage() {
               <article key={course.id} className="marketing-card">
                 <div className="badge">{course.session_count} занятий</div>
                 <h3>{course.name}</h3>
-                <p>{course.description || 'Описание будет добавлено администратором.'}</p>
+                <p>{course.description || ''}</p>
                 <Link to={`/courses/${course.id}`} className="button button--ghost">Открыть курс</Link>
               </article>
             ))}

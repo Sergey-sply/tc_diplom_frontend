@@ -51,7 +51,7 @@ export function TrainerProfilePage() {
       <div className="page-header">
         <div>
           <h1>Профиль тренера</h1>
-          <p>Базовая карточка специалиста и редактирование открытых полей.</p>
+          <p>Ваша карточка специалиста.</p>
         </div>
       </div>
 

@@ -46,7 +46,7 @@ export function AdminTrainersPage() {
 
   return (
     <div className="page-stack">
-      <div className="page-header"><div><h1>Тренеры</h1><p>Создание карточки тренера поверх уже существующего пользователя.</p></div></div>
+      <div className="page-header"><div><h1>Тренеры</h1><p>Привяжите существующего пользователя к роли тренера и заполните его карточку.</p></div></div>
       {error ? <div className="alert alert--error">{error}</div> : null}
       {message ? <div className="alert alert--success">{message}</div> : null}
 
@@ -58,9 +58,7 @@ export function AdminTrainersPage() {
             <label className="field field--full"><span>Bio</span><textarea rows={4} value={form.bio ?? ''} onChange={(event) => setForm((prev) => ({ ...prev, bio: event.target.value }))} /></label>
             <div className="field field--full"><button className="button" type="submit">Создать</button></div>
           </form>
-          <div className="alert alert--info">
-            Сейчас backend ожидает уже существующий <code>user_id</code>. Для удобной админки стоит добавить поиск/список пользователей и назначение ролей.
-          </div>
+
         </SectionCard>
 
         <SectionCard title="Список тренеров">

@@ -28,7 +28,7 @@ export function TrainerClientPage() {
       <div className="page-header">
         <div>
           <h1>Карточка клиента</h1>
-          <p>Тренер может изучить базовую анкету клиента и подготовиться к занятию.</p>
+          <p>Основные данные клиента и его медицинская анкета.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}

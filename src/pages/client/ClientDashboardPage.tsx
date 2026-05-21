@@ -33,7 +33,7 @@ export function ClientDashboardPage() {
       <div className="page-header">
         <div>
           <h1>Кабинет клиента</h1>
-          <p>Здесь видно ваши активные курсы, ближайшие занятия и уведомления на сайте.</p>
+          <p>Актуальная информация по вашим курсам и расписанию.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}

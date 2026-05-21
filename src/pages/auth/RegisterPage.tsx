@@ -49,7 +49,7 @@ export function RegisterPage() {
         <div>
           <div className="badge">Регистрация</div>
           <h1>Создание аккаунта клиента</h1>
-          <p>После регистрации пользователь сразу получает refresh cookie и access token для работы с API.</p>
+          
         </div>
 
         {error ? <div className="alert alert--error">{error}</div> : null}

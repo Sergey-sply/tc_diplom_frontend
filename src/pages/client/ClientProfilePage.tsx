@@ -48,7 +48,7 @@ export function ClientProfilePage() {
       <div className="page-header">
         <div>
           <h1>Кабинет клиента</h1>
-          <p>Здесь хранится ваша анкета, контакты и базовые данные для обучения.</p>
+          <p>Ваши личные данные и медицинская анкета.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}

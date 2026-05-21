@@ -31,7 +31,7 @@ export function AdminDashboardPage() {
       <div className="page-header">
         <div>
           <h1>Кабинет администратора</h1>
-          <p>Управление справочниками, недельной сеткой расписания, статьями и ролями персонала.</p>
+          <p>Обзор основных показателей системы.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}
@@ -42,14 +42,7 @@ export function AdminDashboardPage() {
         <StatCard label="Тренеры" value={stats.trainers} />
         <StatCard label="Статьи" value={stats.articles} />
       </div>
-      <SectionCard title="Как работать дальше">
-        <ul className="ordered-list">
-          <li>Заполнить справочники активностей и нормативов.</li>
-          <li>Собрать курсы как последовательность занятий.</li>
-          <li>Создать расписание недели и дублировать его по мере необходимости.</li>
-          <li>Публиковать статьи и следить за уведомлениями пользователей.</li>
-        </ul>
-      </SectionCard>
+
     </div>
   );
 }

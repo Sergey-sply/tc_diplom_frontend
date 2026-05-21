@@ -29,7 +29,7 @@ export function ClientEnrollmentsPage() {
       <div className="page-header">
         <div>
           <h1>Мои курсы</h1>
-          <p>Все записи пользователя на курсы и их статус.</p>
+          <p>История записей на курсы и их текущий статус.</p>
         </div>
         <Link className="button button--ghost" to="/courses">
           Выбрать еще курс

@@ -44,7 +44,7 @@ export function AdminNormativesPage() {
 
   return (
     <div className="page-stack">
-      <div className="page-header"><div><h1>Нормативы</h1><p>Справочник метрик для повторных замеров по ходу курса.</p></div></div>
+      <div className="page-header"><div><h1>Нормативы</h1><p>Справочник показателей, по которым фиксируются результаты клиентов.</p></div></div>
       {error ? <div className="alert alert--error">{error}</div> : null}
       {message ? <div className="alert alert--success">{message}</div> : null}
 

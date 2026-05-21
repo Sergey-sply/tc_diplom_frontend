@@ -79,7 +79,7 @@ export function AdminCoursesPage() {
 
   return (
     <div className="page-stack">
-      <div className="page-header"><div><h1>Курсы</h1><p>Курс — это последовательность занятий. Число шагов и есть число занятий в курсе.</p></div></div>
+      <div className="page-header"><div><h1>Курсы</h1><p>Каждый курс состоит из последовательности занятий. Добавьте шаги курса и сохраните.</p></div></div>
       {error ? <div className="alert alert--error">{error}</div> : null}
       {message ? <div className="alert alert--success">{message}</div> : null}
 

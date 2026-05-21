@@ -27,7 +27,7 @@ export function PublicCoursesPage() {
         <div className="page-header">
           <div>
             <h1>Все курсы</h1>
-            <p>Выберите направление подготовки и посмотрите, какие занятия входят в курс.</p>
+            <p>Выберите курс и ознакомьтесь с программой занятий.</p>
           </div>
         </div>
         {error ? <div className="alert alert--error">{error}</div> : null}

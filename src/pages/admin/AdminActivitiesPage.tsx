@@ -47,7 +47,7 @@ export function AdminActivitiesPage() {
 
   return (
     <div className="page-stack">
-      <div className="page-header"><div><h1>Активности</h1><p>Каталог типов занятий центра подготовки.</p></div></div>
+      <div className="page-header"><div><h1>Активности</h1><p>Справочник типов занятий, используемых при составлении курсов.</p></div></div>
       {error ? <div className="alert alert--error">{error}</div> : null}
       {message ? <div className="alert alert--success">{message}</div> : null}
 

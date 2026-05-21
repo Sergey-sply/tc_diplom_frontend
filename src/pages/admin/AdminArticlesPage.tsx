@@ -52,7 +52,7 @@ export function AdminArticlesPage() {
       <div className="page-header">
         <div>
           <h1>Статьи</h1>
-          <p>Главная страница берет отсюда полезные материалы и новости центра.</p>
+          <p>Публикуйте новости и полезные материалы для клиентов центра.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}

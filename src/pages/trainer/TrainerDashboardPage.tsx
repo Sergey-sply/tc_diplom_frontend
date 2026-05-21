@@ -31,7 +31,7 @@ export function TrainerDashboardPage() {
       <div className="page-header">
         <div>
           <h1>Кабинет тренера</h1>
-          <p>Управляйте своим расписанием по дням, изучайте анкеты клиентов и ведите посещаемость.</p>
+          <p>Обзор вашего расписания и клиентов на текущую неделю.</p>
         </div>
       </div>
       {error ? <div className="alert alert--error">{error}</div> : null}
@@ -40,13 +40,7 @@ export function TrainerDashboardPage() {
         <StatCard label="Клиенты недели" value={attendees} hint="Суммарно по слотам" />
         <StatCard label="Опыт" value={`${profile?.experience_years ?? 0} лет`} hint={profile ? `${profile.last_name} ${profile.first_name}` : 'Профиль тренера'} />
       </div>
-      <SectionCard title="Что можно делать">
-        <ul className="ordered-list">
-          <li>Открывать расписание по дням и видеть активность в каждом слоте.</li>
-          <li>Проваливаться в карточку клиента прямо из слота.</li>
-          <li>Отмечать посещаемость и отдельно заполнять нормативы.</li>
-        </ul>
-      </SectionCard>
+
     </div>
   );
 }

@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { listActivities, listAdminCourses, listNormatives, listTrainers } from '../../api/admin';
 import { listAdminArticles } from '../../api/content';
 import { ApiError } from '../../api/http';
-import { SectionCard } from '../../components/SectionCard';
 import { StatCard } from '../../components/StatCard';
 
 export function AdminDashboardPage() {

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { getTrainerProfile, getTrainerWeekSchedule } from '../../api/trainer';
 import { ApiError } from '../../api/http';
-import { SectionCard } from '../../components/SectionCard';
 import { StatCard } from '../../components/StatCard';
 import { formatDateInput, getWeekStart } from '../../lib/format';
 import type { TrainerRead, TrainerWeekSlotRead } from '../../types/api';
